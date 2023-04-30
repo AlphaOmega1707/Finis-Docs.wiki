@@ -1,10 +1,12 @@
-The 8ball command is a command with the formatting /8ball question:(actual question).
+The 8ball command is a command with the purpose of answering yes or no questions
 
-example: /8ball question:is the world made out of bricks?
+Syntax being: `/8ball question:(actual question)`
+
+example: `/8ball question:is the world made out of bricks?`
 
 that would return a answer which is usually yes or no, with a super low chance of exceptions occurring and returning something else.
 
-usage screenshot along with result:
+# Usage screenshot:
 
 ![image](https://user-images.githubusercontent.com/92124453/235339357-88a10ed0-1986-4ed9-a714-3fb54bba9ece.png)
 
