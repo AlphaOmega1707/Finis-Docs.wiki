@@ -6,11 +6,11 @@ syntax is: **`/avatar target:@user#0000 type:type`**
 
 target and type not being required for the command, as one can simply use /avatar and their own profile picture would show up, default to user profile picture instead of server.
 
-**# Specific Target**
+# Specific Target
 
 example `/avatar target:@cuteUserN.9#1813`
 
-**# Server Avatar**
+# Server Avatar
 example `/avatar target:@cuteUserN.9#1813 type:Guild`
 
 usage screenshots:
