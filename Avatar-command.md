@@ -13,6 +13,6 @@ example `/avatar target:@cuteUserN.9#1813`
 # Server Avatar
 example `/avatar target:@cuteUserN.9#1813 type:Guild`
 
-usage screenshots:
+# usage screenshots:
 
 ![image](https://user-images.githubusercontent.com/92124453/235339646-3dc2ce99-0181-4b2a-bf7f-fb32216bc281.png)
